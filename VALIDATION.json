@@ -1,0 +1,122 @@
+{
+  "started_at_utc": "2026-10-21T21:29:14.961334+00:00",
+  "runner": "nbclient with a newly started ipykernel process",
+  "external_source_csv_present": false,
+  "executed_cells": [
+    {
+      "index": 1,
+      "source_sha256": "4ec078a707a168f8dcb1519f64f2df451fe20daa0fb2a10b9c1ead16136704d5"
+    },
+    {
+      "index": 3,
+      "source_sha256": "d1a08eeccbb41ff6622ee35765509bf3d2357724a2478a06f1b4dbd52326be1c"
+    },
+    {
+      "index": 4,
+      "source_sha256": "08e0a33be1b643a9658c675937034d604ba76b5f27a8627de2f2c086ea1b3f53"
+    },
+    {
+      "index": 6,
+      "source_sha256": "08a7b4beb498620ad75b65351655ac4701f8ebced2cf5bb22d92449072878181"
+    },
+    {
+      "index": 8,
+      "source_sha256": "b309f3d1905b72b55142a0558cbfc0c0b8631424171e1900b9033de56b981c71"
+    },
+    {
+      "index": 10,
+      "source_sha256": "9bbd0a61ae941325919e126046482663f4f62359f8691ce9e45572b83c49df08"
+    },
+    {
+      "index": 12,
+      "source_sha256": "123701e99d0b2d6ef56b628be2fdb4c6c26838e4afee2828338f9a2a561eec00"
+    },
+    {
+      "index": 14,
+      "source_sha256": "702b46372b37076800d7bd422dc55898013a62357a0fcfd3ee34d330a0b51893"
+    },
+    {
+      "index": 16,
+      "source_sha256": "832ab1ac1c8201cf4eff604d870c7b207b34289833fa49c6514a9977985833d8"
+    },
+    {
+      "index": 18,
+      "source_sha256": "83fc10e663123e768d35b3e691d22ffef015607ac7b7025cfc73e57a95740a4f"
+    }
+  ],
+  "kernel_identity": {
+    "shell_class": {
+      "status": "ok",
+      "data": {
+        "text/plain": "'ZMQInteractiveShell'"
+      },
+      "metadata": {}
+    },
+    "kernel_class": {
+      "status": "ok",
+      "data": {
+        "text/plain": "'IPythonKernel'"
+      },
+      "metadata": {}
+    }
+  },
+  "completed_at_utc": "2026-10-21T21:29:27.218674+00:00",
+  "duration_seconds": 12.257,
+  "execution_errors": 0,
+  "executed_code_cells": 10,
+  "notebook_sha256": "62f27cb4d7e65cdc141b94b74ffbe853fc322be608024f499aa0a59a2168b4dd",
+  "browser_validation": {
+    "status": "passed",
+    "method": "Visible in-app browser interaction on the delivered HTML",
+    "checks": [
+      "Salary selection updates the outlier axis and boxes",
+      "Salary / MinMaxScaler selection updates the axis to 0-1",
+      "City selection displays five city categories",
+      "Education selection displays Bachelor, Master and PhD",
+      "Cherry heatmap and equality line visually reviewed"
+    ],
+    "scope": "Offline HTML dashboard tested. Embedded interactive output is also supplied in the notebook; Jupyter/Colab front-end trust and rendering vary."
+  },
+  "independent_artifact_checks": {
+    "completed_at_utc": "2026-10-21T21:30:12.761720+00:00",
+    "embedded_source_matches_original_bytes": true,
+    "numpy_percentile_row_filter_matches_audit": true,
+    "csv_inverse_scaling_matches_source": true,
+    "csv_category_columns_match_source": true,
+    "unscaled_fields_match_source": true,
+    "saved_notebook_executed_without_errors": true,
+    "embedded_static_chart_panels": 3,
+    "pdf_pages": 1,
+    "external_dashboard_script_dependencies": 0,
+    "notebook_numerical_checks_passed": 19,
+    "department_brief_interpretation_highlighted": true,
+    "summary_report_words": 256,
+    "summary_report_body_font_points": 10.5
+  },
+  "files": {
+    "Feature_Engineering_Analysis.ipynb": {
+      "bytes": 6996539,
+      "sha256": "62f27cb4d7e65cdc141b94b74ffbe853fc322be608024f499aa0a59a2168b4dd"
+    },
+    "groundwork_results/Feature_Engineering_Summary.pdf": {
+      "bytes": 3378,
+      "sha256": "a6e74a9be8bfcb949c6543fda8ba676ebbb199714f19cc4a5d016d7a76a776b1"
+    },
+    "groundwork_results/Groundwork_Interactive.html": {
+      "bytes": 4898863,
+      "sha256": "80613958bed027a854c040dbde9b67536f7374b71863d44c20f3d45ad856f167"
+    },
+    "groundwork_results/preprocessing_audit.json": {
+      "bytes": 28892,
+      "sha256": "92ee869680a2e8009fde3aebfd589cb312a64f49ea00f32c5ea8e2411dcad655"
+    },
+    "groundwork_results/processed_feature_engineering_dataset.csv": {
+      "bytes": 7084142,
+      "sha256": "f7b2b08d216f380e1aac7327100dfcba187ac37b204ff299ef6e231cef4d4993"
+    },
+    "README.md": {
+      "bytes": 2563,
+      "sha256": "4cbdca7c9446584ca861a1d21aa3a7aedea878bb9a5c8dccc1ae6f8f9da44d39"
+    }
+  }
+}
